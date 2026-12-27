@@ -8,7 +8,7 @@
 
 [![Portfolio](images/badge-portfolio.svg)](https://avaiadev.vercel.app)
 [![GitHub](images/badge-github.svg)](https://github.com/idrees4u)
-[![Instagram](images/badge-instagram.svg)](https://www.instagram.com/idr3es4u)
+[![Telegram](images/badge-telegram.svg)](https://t.me/idrees4u)
 
 </div>
 
@@ -99,7 +99,7 @@ const idrees = {
 
 [![Portfolio](images/badge-portfolio.svg)](https://avaiadev.vercel.app)
 [![GitHub](images/badge-github.svg)](https://github.com/idrees4u)
-[![Instagram](images/badge-instagram.svg)](https://www.instagram.com/idr3es4u)
+[![Telegram](images/badge-telegram.svg)](https://t.me/idrees4u)
 
 </div>
 
