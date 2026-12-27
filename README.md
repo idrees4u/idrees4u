@@ -6,9 +6,9 @@
 
 <em>I build websites, map the land, and turn data into decisions.</em>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-avaiadev.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://avaiadev.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-idrees4u-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/idrees4u)
-[![Instagram](https://img.shields.io/badge/Instagram-idr3es4u-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/idr3es4u)
+[![Portfolio](images/badge-portfolio.svg)](https://avaiadev.vercel.app)
+[![GitHub](images/badge-github.svg)](https://github.com/idrees4u)
+[![Instagram](images/badge-instagram.svg)](https://www.instagram.com/idr3es4u)
 
 </div>
 
@@ -97,9 +97,9 @@ const idrees = {
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-avaiadev.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://avaiadev.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-idrees4u-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/idrees4u)
-[![Instagram](https://img.shields.io/badge/Instagram-idr3es4u-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/idr3es4u)
+[![Portfolio](images/badge-portfolio.svg)](https://avaiadev.vercel.app)
+[![GitHub](images/badge-github.svg)](https://github.com/idrees4u)
+[![Instagram](images/badge-instagram.svg)](https://www.instagram.com/idr3es4u)
 
 </div>
 
