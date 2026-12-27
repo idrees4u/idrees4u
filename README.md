@@ -74,7 +74,7 @@ const idrees = {
 
 ```text
 ▸ Web Development   → Python, Flask, JavaScript, HTML, CSS
-▸ GIS & Surveying   → Levelling, setting out, coordinate conversion
+▸ GIS & Surveying   → Geoprocessing and Analysis,Land Surveying
 ▸ Data              → Cleaning, analysis and decisions from data
 ▸ Automation        → Small tools that remove repetitive work
 ```
