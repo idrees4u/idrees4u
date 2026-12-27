@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hey, I'm Sachit 👋
+# Hey, I'm Idrees 👋
 
-### `> building things that work.`
+### `> building to solve to problems.`
 
 <em>✏️ What you built and why it matters.</em>
 
@@ -22,10 +22,11 @@
 ## ⚡ What I Do
 
 ```
-const sachit = {
-  role: "✏️ your role",
-  education: "✏️ your education",
-  focus: ✏️ your focus,
+const idrees = {
+  role: ["fullstack Developer","Data Scientist","GIS Expert"],
+  education: "HND Surveying and Geoinformatics",
+  focus: "Automation and Web Development",
+  language: ["English","Arabic","Yoruba"],
   philosophy: "Learn by building → Ship → Iterate",
   available: true,
 };
@@ -79,7 +80,7 @@ const sachit = {
 
 <div align="center">
 
-![Sachit's GitHub stats](https://www.gitskins.com/api/section/stats?username=idrees4u&theme=github-dark&mode=dark)
+![Idrees's GitHub stats](https://www.gitskins.com/api/section/stats?username=idrees4u&theme=github-dark&mode=dark)
 
 ![Top Languages](https://www.gitskins.com/api/section/stack?username=idrees4u&theme=github-dark&mode=dark)
 
